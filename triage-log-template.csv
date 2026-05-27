@@ -1,0 +1,4 @@
+Ticket ID,Received At,From Email,Subject,Category,Urgency,Summary,Assigned Team,Confidence
+TKT-1748000001,2025-05-24T10:00:00.000Z,user@example.com,Cannot log in to my account,account_access,high,Customer cannot access their account after password reset attempt,engineering,0.97
+TKT-1748000002,2025-05-24T10:15:00.000Z,jane@company.com,Question about invoice #4821,billing,medium,Customer requesting clarification on a charge that appeared on their last invoice,billing,0.91
+TKT-1748000003,2025-05-24T10:30:00.000Z,dev@startup.io,How do I export my data?,general_inquiry,low,Customer asking how to export their account data in CSV format,support,0.88

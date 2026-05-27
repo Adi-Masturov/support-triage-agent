@@ -1,0 +1,23 @@
+{
+  "request": {
+    "from_email": "jane@startup.io",
+    "subject": "Export button not working in dashboard",
+    "message": "The CSV export button on the analytics dashboard stopped working after yesterday's update. I can still access the data manually, but the export is broken. Not urgent but please fix soon."
+  },
+  "response": {
+    "ticket_id": "TKT-1748000002",
+    "received_at": "2026-05-27T10:15:00.000Z",
+    "output": {
+      "category": "bug",
+      "urgency": "medium",
+      "summary": "CSV export button broken after recent update, workaround available.",
+      "suggested_response": "Thank you for reporting this. We've confirmed a bug with the export button introduced in yesterday's release. Our team is working on a fix, expected within 24 hours. In the meantime, you can access data via the API.",
+      "assigned_team": "engineering",
+      "confidence_score": 0.91
+    },
+    "sla_hours": 24,
+    "escalate": false,
+    "priority_label": "MEDIUM PRIORITY",
+    "triage_status": "queued"
+  }
+}

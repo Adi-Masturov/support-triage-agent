@@ -1,0 +1,23 @@
+{
+  "request": {
+    "from_email": "dev@freelancer.com",
+    "subject": "How do I export my data to CSV?",
+    "message": "Hi, I would like to know how to export my account data in CSV format. I looked through the docs but couldn't find it. Thanks!"
+  },
+  "response": {
+    "ticket_id": "TKT-1748000003",
+    "received_at": "2026-05-27T10:30:00.000Z",
+    "output": {
+      "category": "general_inquiry",
+      "urgency": "low",
+      "summary": "Customer asking how to export account data in CSV format.",
+      "suggested_response": "Thanks for reaching out! To export your data as CSV, go to Settings > Data > Export and select CSV format. The file will be emailed to your account address within a few minutes. Let us know if you need any help!",
+      "assigned_team": "support",
+      "confidence_score": 0.88
+    },
+    "sla_hours": 72,
+    "escalate": false,
+    "priority_label": "LOW PRIORITY",
+    "triage_status": "backlog"
+  }
+}

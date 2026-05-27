@@ -1,0 +1,23 @@
+{
+  "request": {
+    "from_email": "john@acmecorp.com",
+    "subject": "Production database is down",
+    "message": "Our entire production database has been unreachable for the past 30 minutes. All users are affected and we are losing revenue. This is critical."
+  },
+  "response": {
+    "ticket_id": "TKT-1748000001",
+    "received_at": "2026-05-27T10:00:00.000Z",
+    "output": {
+      "category": "bug",
+      "urgency": "high",
+      "summary": "Production database is down, affecting all users and causing revenue loss.",
+      "suggested_response": "We are aware of the production database outage and treating this as our highest priority. Our engineering team has been paged and is actively investigating. We will provide updates every 30 minutes until resolved.",
+      "assigned_team": "engineering",
+      "confidence_score": 0.97
+    },
+    "sla_hours": 4,
+    "escalate": true,
+    "priority_label": "HIGH PRIORITY",
+    "triage_status": "escalated"
+  }
+}
